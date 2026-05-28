@@ -1,0 +1,242 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.API\\ShopEase.API.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.API\\ShopEase.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.API\\ShopEase.API.csproj",
+        "projectName": "ShopEase.API",
+        "projectPath": "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.API\\ShopEase.API.csproj",
+        "packagesPath": "C:\\Users\\Diwakar\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Diwakar\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.Core\\ShopEase.Core.csproj": {
+                "projectPath": "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.Core\\ShopEase.Core.csproj"
+              },
+              "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.Infrastructure\\ShopEase.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.Infrastructure\\ShopEase.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.27, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.Core\\ShopEase.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.Core\\ShopEase.Core.csproj",
+        "projectName": "ShopEase.Core",
+        "projectPath": "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.Core\\ShopEase.Core.csproj",
+        "packagesPath": "C:\\Users\\Diwakar\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Diwakar\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.Infrastructure\\ShopEase.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.Infrastructure\\ShopEase.Infrastructure.csproj",
+        "projectName": "ShopEase.Infrastructure",
+        "projectPath": "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.Infrastructure\\ShopEase.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\Diwakar\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Diwakar\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.Core\\ShopEase.Core.csproj": {
+                "projectPath": "C:\\Users\\Diwakar\\Desktop\\New folder\\ShopEase\\src\\ShopEase.Core\\ShopEase.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.421/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
